@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="e080923793a98b94cba53a6efaba10fd" label="Training Attendance" max_length="40" name="x_1913392_placem_0_training_attendance" type="collection">
+        <element choice="1" default="ongoing" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ongoing" sequence="1" value="ongoing"/>
+                <element inactive_on_update="false" label="Dropped" sequence="2" value="dropped"/>
+                <element inactive_on_update="false" label="Completed" sequence="0" value="completed"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Training Date" max_length="40" name="training_date" type="glide_date"/>
+        <element label="Student" max_length="32" name="student" reference="x_1913392_placem_0_student_profile" type="reference"/>
+        <element default="0" label="Attendance Percentage" max_length="40" name="attendance_percentage" type="integer"/>
+        <element label="Training Name" max_length="100" name="training_name" type="string"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

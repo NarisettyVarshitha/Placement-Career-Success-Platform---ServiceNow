@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="INSERT_OR_UPDATE">
+        <access/>
+        <actions_access>true</actions_access>
+        <alter_access>true</alter_access>
+        <caller_access/>
+        <client_scripts_access>true</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>true</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_df_table>false</is_df_table>
+        <is_extendable>false</is_extendable>
+        <label>Academic Details</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_1913392_placem_0_academic_details</name>
+        <number_ref display_value="ACD">58db245a93658f54cba53a6efaba1033</number_ref>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class/>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 05:44:14</sys_created_on>
+        <sys_id>08dbe05a93658f54cba53a6efaba10dc</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Academic Details</sys_name>
+        <sys_package display_value="Placement Career Success Platform" source="x_1913392_placem_0">9012d8ca93e10f54cba53a6efaba1004</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Placement Career Success Platform">9012d8ca93e10f54cba53a6efaba1004</sys_scope>
+        <sys_update_name>sys_db_object_08dbe05a93658f54cba53a6efaba10dc</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 05:44:14</sys_updated_on>
+        <update_access>true</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+</record_update>

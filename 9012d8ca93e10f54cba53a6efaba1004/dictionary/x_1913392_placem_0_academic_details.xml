@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="08dbe05a93658f54cba53a6efaba10dc" label="Academic Details" max_length="40" name="x_1913392_placem_0_academic_details" type="collection">
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="CGA" mandatory="true" max_length="38" name="cga" type="decimal"/>
+        <element choice="1" label="Academic Status" mandatory="true" max_length="40" name="academic_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Warning" sequence="1" value="warning"/>
+                <element inactive_on_update="false" label="Good Standing" sequence="0" value="good_standing"/>
+                <element inactive_on_update="false" label="Detained" sequence="2" value="detained"/>
+            </choice>
+        </element>
+        <element label="SGPA" mandatory="true" max_length="38" name="sgpa" type="decimal"/>
+        <element choice="1" label="Semester" mandatory="true" max_length="40" name="semester" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="2" sequence="1" value="2"/>
+                <element inactive_on_update="false" label="8" sequence="7" value="8"/>
+                <element inactive_on_update="false" label="1" sequence="0" value="1"/>
+                <element inactive_on_update="false" label="5" sequence="4" value="5"/>
+                <element inactive_on_update="false" label="3" sequence="2" value="3"/>
+                <element inactive_on_update="false" label="6" sequence="5" value="6"/>
+                <element inactive_on_update="false" label="4" sequence="3" value="4"/>
+                <element inactive_on_update="false" label="7" sequence="6" value="7"/>
+            </choice>
+        </element>
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_1913392_placem_0_student_profile" type="reference"/>
+        <element label="Backlogs" max_length="40" name="backlogs" type="integer"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

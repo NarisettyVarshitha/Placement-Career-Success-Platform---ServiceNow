@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="INSERT_OR_UPDATE">
+        <category display_value="" name="x_1913392_placem_0_student_applications">x_1913392_placem_0_student_applications</category>
+        <maximum_digits>4</maximum_digits>
+        <number>1000</number>
+        <prefix>STUA</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-22 04:39:20</sys_created_on>
+        <sys_id>4520f2fe93a1c394cba53a6efaba1089</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>STUA</sys_name>
+        <sys_package display_value="Placement Career Success Platform" source="x_1913392_placem_0">9012d8ca93e10f54cba53a6efaba1004</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Placement Career Success Platform">9012d8ca93e10f54cba53a6efaba1004</sys_scope>
+        <sys_update_name>sys_number_4520f2fe93a1c394cba53a6efaba1089</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-22 04:39:20</sys_updated_on>
+    </sys_number>
+</record_update>

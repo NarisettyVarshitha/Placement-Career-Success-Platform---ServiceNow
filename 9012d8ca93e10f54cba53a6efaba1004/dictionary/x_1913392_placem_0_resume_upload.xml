@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="86dc4e3f93698b94cba53a6efaba1004" label="Resume Upload" max_length="40" name="x_1913392_placem_0_resume_upload" type="collection">
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_1913392_placem_0_student_profile" type="reference"/>
+        <element default="0" label="Resume Score" max_length="40" name="resume_score" type="integer"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" type="string"/>
+        <element label="Upload Date" max_length="40" name="upload_date" type="glide_date"/>
+        <element label="AI Feedback" max_length="40" name="ai_feedback" type="html"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

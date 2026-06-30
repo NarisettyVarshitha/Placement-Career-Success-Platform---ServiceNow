@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d9c005d293298f54cba53a6efaba109a" label="Company Drive Details" max_length="40" name="x_1913392_placem_0_company_drive_details" type="collection">
+        <element choice="1" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Cancelled" sequence="3" value="cancelled"/>
+                <element inactive_on_update="false" label="Closed" sequence="1" value="closed"/>
+                <element inactive_on_update="false" label="Open" sequence="0" value="open"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+            </choice>
+        </element>
+        <element label="Registration Deadline" max_length="40" name="registration_deadline" type="glide_date"/>
+        <element label="Company Name" mandatory="true" max_length="40" name="company_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Required Skills" max_length="1000" name="required_skills" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element default="0" label="Number of Openings" max_length="40" name="number_of_openings" type="integer"/>
+        <element default="6.0" label="Job Role" mandatory="true" max_length="40" name="job_role" type="string"/>
+        <element label="Minimum CGPA" mandatory="true" max_length="38" name="minimum_cgpa" type="decimal"/>
+        <element label="Eligible Branches" max_length="40" name="eligible_branches" type="string"/>
+        <element default="0" label="Maximum Backlogs Allowed" max_length="40" name="maximum_backlogs_allowed" type="integer"/>
+        <element label="Package" max_length="38" name="package" type="decimal"/>
+        <element label="Drive Date" max_length="40" name="drive_date" type="glide_date"/>
+    </element>
+</database>

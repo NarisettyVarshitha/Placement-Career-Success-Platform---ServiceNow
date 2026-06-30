@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="05c16c1693258f54cba53a6efaba1084" label="Skill Details" max_length="40" name="x_1913392_placem_0_skill_details" type="collection">
+        <element choice="1" label="Skill Source" max_length="40" name="skill_source" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Certification" sequence="3" value="certification"/>
+                <element inactive_on_update="false" label="Academic Course" sequence="0" value="academic_course"/>
+                <element inactive_on_update="false" label="Self Learning" sequence="4" value="self_learning"/>
+                <element inactive_on_update="false" label="Project" sequence="1" value="project"/>
+                <element inactive_on_update="false" label="Hackathon" sequence="5" value="hackathon"/>
+                <element inactive_on_update="false" label="Internship" sequence="2" value="internship"/>
+            </choice>
+        </element>
+        <element label="Skill Name" max_length="40" name="skill_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Student" max_length="32" name="student" reference="x_1913392_placem_0_student_profile" type="reference"/>
+        <element choice="1" label="Skill Lvel" max_length="40" name="skill_lvel" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Advanced" sequence="2" value="advanced"/>
+                <element inactive_on_update="false" label="Beginner" sequence="0" value="beginner"/>
+                <element inactive_on_update="false" label="Intermediate" sequence="1" value="intermediate"/>
+            </choice>
+        </element>
+        <element default="False" label="verified" max_length="255" name="verified" type="boolean"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

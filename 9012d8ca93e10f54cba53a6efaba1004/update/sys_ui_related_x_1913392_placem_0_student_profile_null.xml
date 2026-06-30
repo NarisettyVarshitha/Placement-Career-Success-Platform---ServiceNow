@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_1913392_placem_0_student_profile" version="2" view="">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Student Profile - Default view" name="x_1913392_placem_0_student_profile" related_list="NULL" sys_domain="global" view="Default view">a6baabf293a9c394cba53a6efaba1004</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_1913392_placem_0_skill_details.student</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-22 08:55:19</sys_created_on>
+            <sys_id>2ebaa33693a9c394cba53a6efaba104b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-22 08:55:19</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Student Profile - Default view" name="x_1913392_placem_0_student_profile" related_list="NULL" sys_domain="global" view="Default view">a6baabf293a9c394cba53a6efaba1004</list_id>
+            <order_by/>
+            <position>1</position>
+            <related_list>x_1913392_placem_0_certification_tracker.student</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-22 08:55:19</sys_created_on>
+            <sys_id>aebaa33693a9c394cba53a6efaba104c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-22 08:55:19</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Student Profile - Default view" name="x_1913392_placem_0_student_profile" related_list="NULL" sys_domain="global" view="Default view">a6baabf293a9c394cba53a6efaba1004</list_id>
+            <order_by/>
+            <position>2</position>
+            <related_list>x_1913392_placem_0_academic_details.student</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-22 08:55:19</sys_created_on>
+            <sys_id>26baa33693a9c394cba53a6efaba104d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-22 08:55:19</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="Student Profile - Default view" name="x_1913392_placem_0_student_profile" related_list="NULL" sys_domain="global" view="Default view">a6baabf293a9c394cba53a6efaba1004</list_id>
+            <order_by/>
+            <position>3</position>
+            <related_list>x_1913392_placem_0_student_applications.student</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-22 08:55:19</sys_created_on>
+            <sys_id>aabaa33693a9c394cba53a6efaba104d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-22 08:55:19</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>Student Profile - Default view</calculated_name>
+            <filter/>
+            <name>x_1913392_placem_0_student_profile</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-22 08:55:18</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a6baabf293a9c394cba53a6efaba1004</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Student Profile - Default view</sys_name>
+            <sys_package display_value="Placement Career Success Platform" source="x_1913392_placem_0">9012d8ca93e10f54cba53a6efaba1004</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Placement Career Success Platform">9012d8ca93e10f54cba53a6efaba1004</sys_scope>
+            <sys_update_name>sys_ui_related_x_1913392_placem_0_student_profile_null</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-22 08:55:18</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

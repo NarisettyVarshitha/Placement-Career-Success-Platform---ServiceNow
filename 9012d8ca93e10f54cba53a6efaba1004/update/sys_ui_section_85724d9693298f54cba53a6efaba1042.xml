@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Eligibility Criteria" section_id="85724d9693298f54cba53a6efaba1042" sys_domain="global" table="x_1913392_placem_0_company_drive_details" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>minimum_cgpa</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 07:26:48</sys_created_on>
+            <sys_id>1f3336fb93ad8b94cba53a6efaba10bf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Eligibility Criteria" display_value="Eligibility Criteria" name="x_1913392_placem_0_company_drive_details" sys_domain="global" view="Default view">85724d9693298f54cba53a6efaba1042</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 07:26:48</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>eligible_branches</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 07:26:48</sys_created_on>
+            <sys_id>d33336fb93ad8b94cba53a6efaba10c1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Eligibility Criteria" display_value="Eligibility Criteria" name="x_1913392_placem_0_company_drive_details" sys_domain="global" view="Default view">85724d9693298f54cba53a6efaba1042</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 07:26:48</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 07:26:48</sys_created_on>
+            <sys_id>533336fb93ad8b94cba53a6efaba10c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Eligibility Criteria" display_value="Eligibility Criteria" name="x_1913392_placem_0_company_drive_details" sys_domain="global" view="Default view">85724d9693298f54cba53a6efaba1042</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 07:26:48</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>maximum_backlogs_allowed</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 07:26:48</sys_created_on>
+            <sys_id>df3336fb93ad8b94cba53a6efaba10c2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Eligibility Criteria" display_value="Eligibility Criteria" name="x_1913392_placem_0_company_drive_details" sys_domain="global" view="Default view">85724d9693298f54cba53a6efaba1042</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 07:26:48</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>required_skills</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-25 07:26:48</sys_created_on>
+            <sys_id>5f3336fb93ad8b94cba53a6efaba10c3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Eligibility Criteria" display_value="Eligibility Criteria" name="x_1913392_placem_0_company_drive_details" sys_domain="global" view="Default view">85724d9693298f54cba53a6efaba1042</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-25 07:26:48</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Eligibility Criteria</caption>
+            <header>false</header>
+            <name>x_1913392_placem_0_company_drive_details</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-20 07:23:09</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>85724d9693298f54cba53a6efaba1042</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1913392_placem_0_company_drive_details</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Placement Career Success Platform" source="x_1913392_placem_0">9012d8ca93e10f54cba53a6efaba1004</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Placement Career Success Platform">9012d8ca93e10f54cba53a6efaba1004</sys_scope>
+            <sys_update_name>sys_ui_section_85724d9693298f54cba53a6efaba1042</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-20 07:23:09</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

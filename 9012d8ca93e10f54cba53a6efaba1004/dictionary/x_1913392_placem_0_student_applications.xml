@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="ac20f2fe93a1c394cba53a6efaba1030" label="Student Applications" max_length="40" name="x_1913392_placem_0_student_applications" type="collection">
+        <element label="Student" mandatory="true" max_length="32" name="student" reference="x_1913392_placem_0_student_profile" type="reference"/>
+        <element choice="1" default="applied" label="Application Status" mandatory="true" max_length="40" name="application_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Interview Scheduled" sequence="2" value="interview_scheduled"/>
+                <element inactive_on_update="false" label="Selected" sequence="3" value="selected"/>
+                <element inactive_on_update="false" label="Rejected" sequence="4" value="rejected"/>
+                <element inactive_on_update="false" label="Applied" sequence="0" value="applied"/>
+                <element inactive_on_update="false" label="Shortlisted" sequence="1" value="shortlisted"/>
+                <element inactive_on_update="false" label="Withdrawn" sequence="5" value="withdrawn"/>
+            </choice>
+        </element>
+        <element label="Interview Date" max_length="40" name="interview_date" type="glide_date"/>
+        <element label="Required Skills" max_length="40" name="required_skills" type="string"/>
+        <element label="Eligibility Reason" max_length="300" name="eligibility_reason" type="string"/>
+        <element label="Application Date" max_length="40" name="application_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" read_only="true" type="string"/>
+        <element label="Comments" max_length="400" name="comments" type="string"/>
+        <element label="Company Drive" mandatory="true" max_length="32" name="company_drive" reference="x_1913392_placem_0_company_drive_details" type="reference"/>
+        <index name="index">
+            <element name="company_drive"/>
+        </index>
+        <index name="index2">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

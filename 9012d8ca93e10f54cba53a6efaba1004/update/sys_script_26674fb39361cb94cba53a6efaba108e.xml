@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1913392_placem_0_student_applications</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Check Student Eligibility</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous) {
+
+    // Student record
+    var student = current.student.getRefRecord();
+
+    // Company Drive record
+    var drive = current.company_drive.getRefRecord();
+
+    // Read Student values
+    var studentCGPA = parseFloat(student.cgpa);
+    var studentBacklogs = parseInt(student.backlog);
+
+    // Read Company criteria
+    var minCGPA = parseFloat(drive.minimum_cgpa);
+    var maxBacklogs = parseInt(drive.maximum_backlogs_allowed);
+
+    // Eligibility Check
+    if (studentCGPA >= minCGPA &&
+        studentBacklogs <= maxBacklogs) {
+
+        current.application_status = "eligible";
+        current.eligibility_reason = "Eligible for Drive";
+
+    } else {
+
+        current.application_status = "not_eligible";
+
+        if (studentCGPA < minCGPA) {
+            current.eligibility_reason =
+                "CGPA below required criteria";
+        } else {
+            current.eligibility_reason =
+                "Backlogs exceed allowed limit";
+        }
+    }
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-25 09:09:53</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>26674fb39361cb94cba53a6efaba108e</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Check Student Eligibility</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Placement Career Success Platform" source="x_1913392_placem_0">9012d8ca93e10f54cba53a6efaba1004</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Placement Career Success Platform">9012d8ca93e10f54cba53a6efaba1004</sys_scope>
+        <sys_update_name>sys_script_26674fb39361cb94cba53a6efaba108e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-25 09:31:32</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=26674fb39361cb94cba53a6efaba108e"/>
+</record_update>
